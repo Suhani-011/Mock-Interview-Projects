@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.form-label{
+    margin: 0;
+}
+.blogbox{
+    border: 1px solid black;
+    padding: 30px;
+    margin-top: 50px;
+    border-radius: 20px;
+    width: 500px;
+}
