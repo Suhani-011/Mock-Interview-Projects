@@ -1,0 +1,13 @@
+*{
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.box{
+  width: 400px;
+  border: 1px solid black;
+  padding: 30px;
+  border-radius: 20px;
+  background-color:rgb(111, 113, 126);
+}
